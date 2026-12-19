@@ -1,0 +1,10 @@
+{
+  "schema": "agenda.effect-expectation.v1",
+  "scope": {
+    "operation_id": "ticket-1",
+    "effect_kind": "insert",
+    "target_ref": "review-ledger"
+  },
+  "expected_effect": "exactly_one",
+  "effect_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+}

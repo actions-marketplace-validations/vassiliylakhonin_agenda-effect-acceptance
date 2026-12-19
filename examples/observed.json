@@ -1,0 +1,18 @@
+{
+  "schema": "agenda.effect-observation.v1",
+  "scope": {
+    "operation_id": "ticket-1",
+    "effect_kind": "insert",
+    "target_ref": "review-ledger"
+  },
+  "status": "complete",
+  "records": [
+    {
+      "operation_id": "ticket-1",
+      "effect_kind": "insert",
+      "target_ref": "review-ledger",
+      "record_id": "row-1",
+      "effect_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

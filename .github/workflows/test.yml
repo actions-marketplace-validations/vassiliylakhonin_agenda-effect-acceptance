@@ -1,0 +1,40 @@
+name: Test effect acceptance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Exercise shell wrapper and failure path
+        run: bash tests/smoke.sh
+      - name: Check one supplied record through the action
+        id: single
+        uses: ./
+        with:
+          expectation: examples/expected.json
+          observation: examples/observed.json
+      - name: Reject duplicate through the action
+        id: duplicate
+        continue-on-error: true
+        uses: ./
+        with:
+          expectation: examples/expected.json
+          observation: examples/duplicate.json
+      - name: Assert both action outcomes
+        env:
+          SINGLE: ${{ steps.single.outputs.result }}
+          DUPLICATE: ${{ steps.duplicate.outputs.result }}
+          DUPLICATE_STEP: ${{ steps.duplicate.outcome }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          assert json.loads(os.environ["SINGLE"])["outcome"] == "one_effect_matches_supplied_expectation"
+          assert os.environ["DUPLICATE_STEP"] == "failure"
+          assert json.loads(os.environ["DUPLICATE"])["findings"] == ["duplicate_effect"]
+          PY
