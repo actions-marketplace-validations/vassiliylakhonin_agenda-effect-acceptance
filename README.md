@@ -23,3 +23,7 @@ For production workflows, pin third-party actions to a reviewed full commit SHA.
 - [Worked case: lost acknowledgement and duplicate writes](https://agendamcp.dpdns.org/research/agent-effect-acceptance?utm_source=github&utm_medium=referral&utm_campaign=effect_acceptance_action)
 - [Upstream implementation and additional examples](https://github.com/vassiliylakhonin/agenda-intelligence-md)
 - MIT License; the standalone verifier is extracted from the upstream `src/agenda_intelligence/effect_acceptance.py` (source blob `4a71eb1ab57c4ee8f6e34af72ba88a07a0a7922c`).
+
+## Citation
+
+For the v1.0.0 reproducibility package (source snapshot and synthetic regression checks), cite [Lakhonin (2026), DOI 10.5281/zenodo.25661816](https://doi.org/10.5281/zenodo.25661816). It is a software artifact, not a peer-reviewed article or live-execution evaluation. The DOI refers to the archived package rather than the GitHub release itself.

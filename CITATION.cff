@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use the software, please cite the version you used. For the v1.0.0 reproducibility package and its synthetic checks, cite the preferred citation below."
+title: "Agenda Effect Acceptance"
+type: software
+authors:
+  - given-names: Vassiliy
+    family-names: Lakhonin
+    orcid: https://orcid.org/0000-0002-7967-8150
+version: "1.0.0"
+date-released: "2026-12-19"
+commit: 1f2709312cc1d3599a5f7df96aec7ee6628b11b6
+repository-code: https://github.com/vassiliylakhonin/agenda-effect-acceptance
+license: MIT
+preferred-citation:
+  type: software
+  title: "Agenda Effect Acceptance v1.0.0: deterministic synthetic regression and reproducibility package"
+  authors:
+    - given-names: Vassiliy
+      family-names: Lakhonin
+      orcid: https://orcid.org/0000-0002-7967-8150
+  version: "1.0.0"
+  date-released: "2026-12-26"
+  doi: 10.5281/zenodo.25661816
+  url: https://zenodo.org/records/25661816
+  publisher:
+    name: Zenodo
